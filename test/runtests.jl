@@ -1,6 +1,8 @@
 using AbstractSphericalHarmonics
 using ApparentHorizonFinder
 using KorzynskiSpin
+# ApparentHorizonFinder (since v2.1) exports `pointwise` as well
+using KorzynskiSpin: pointwise
 using LinearAlgebra
 using StaticArrays
 using Test
