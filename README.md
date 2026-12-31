@@ -90,6 +90,10 @@ result  = horizon_spin(horizon, metric3, excurv3)
 result  = horizon_spin(horizon, metric3, excurv3; grid=EquiangularGrid(23))
 ```
 
+Both packages export a function `pointwise`. The two are equivalent; to use it
+when both packages are loaded, import one of them explicitly, e.g. with
+`using KorzynskiSpin: pointwise`.
+
 A matrix of surface points at the collocation points (e.g. from
 `horizon_points`) is accepted as well:
 `horizon_spin(points, metric3, excurv3; grid=...)`.
